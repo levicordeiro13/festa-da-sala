@@ -1,0 +1,7 @@
+echo "# festa-da-sala" >> README.md 
+git init 
+git add README.md 
+git commit -m "primeiro commit" 
+git branch -M main 
+git remote add origin https://github.com/levicordeiro13/festa-da-sala.git
+ git push -u origin main
